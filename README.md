@@ -1,6 +1,6 @@
 # spring-boot-learning
 
-Spring Boot, Hibernate, Spring Security, testing and core Java practice projects.
+Core Java, Servlets/JSP, Spring Boot, Hibernate, Spring Security, Kafka/WebFlux and testing practice projects.
 
 Consolidated from separate repos with full commit history preserved. Extra branches from the original repos are kept as `archive/<repo>/<branch>`.
 
@@ -17,3 +17,7 @@ Consolidated from separate repos with full commit history preserved. Extra branc
 | [JUnit](JUnit/) | JUnit notes: assertions and unit test examples |
 | [Mockito](Mockito/) | Mockito notes: stubs, mocks and verification |
 | [k8s](k8s/) | Spring Boot service with a Kubernetes deployment walkthrough |
+| [java_usermanagement](java_usermanagement/) | User management CRUD web app with Servlets, JSP and MySQL (DAO pattern) |
+| [kafka_spring_boot](kafka_spring_boot/) | Kafka producer/consumer streaming Wikimedia recent changes into a database |
+| [reactive_kafka_consumer](reactive_kafka_consumer/) | The same Wikimedia Kafka pipeline, pushed to clients via Server-Sent Events |
+| [live_chart_react_spring_web_flux](live_chart_react_spring_web_flux/) | Live-updating React chart fed by a Spring WebFlux stream |
